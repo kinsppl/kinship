@@ -1,0 +1,14 @@
+/* Page styles for Kinscoin and Kinship. The same file is in both repos: keep them alike. */
+@font-face{font-family:Inter;src:url(inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--ground);color:var(--ink);font:400 15px/22px var(--font-sans)}
+button,input{font:inherit;color:inherit}[hidden]{display:none!important}
+.top{position:sticky;top:0;z-index:20;padding:16px 16px 0;max-width:1132px;margin:0 auto;pointer-events:none}.top>*{pointer-events:auto}
+main{max-width:1132px;margin:0 auto;padding:24px 16px 32px;display:flex;flex-direction:column;gap:28px}
+h1{margin:0;font-size:32px;line-height:38px;font-weight:700;letter-spacing:-.02em}h2{margin:0;font-size:20px;line-height:26px;font-weight:600}p{margin:0}
+.lead{margin-top:6px;color:var(--muted);max-width:560px}.mut{color:var(--muted)}.small{font-size:13px;line-height:18px}
+.note{border-radius:14px;background:#e9e9ef;color:#4a4a4f;padding:10px 14px;font-size:13px;line-height:18px;max-width:560px}
+.card{background:var(--surface);border-radius:20px;padding:20px}
+.sec{display:flex;flex-direction:column;gap:12px}.end{display:flex;flex-wrap:wrap;gap:6px 16px;padding-top:20px;border-top:1px solid var(--line)}a.plain{color:inherit;text-underline-offset:3px}
+.b.w{width:100%}a.b{text-decoration:none}
+ul.list{list-style:none;margin:0;padding:0}ul.list li{display:flex;align-items:center;gap:12px;padding:13px 0;border-top:1px solid var(--divider)}ul.list li:first-child{border-top:0;padding-top:0}ul.list li:last-child{padding-bottom:0}
+@media (min-width:768px){.top{padding:28px 24px 0}main{padding:28px 24px 48px}h1{font-size:40px;line-height:46px}}
